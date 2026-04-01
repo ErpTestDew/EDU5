@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="78f6395b-3828-4705-9bd5-fadba39eaea6">
+  <producedTypes>
+    <objectType typeId="86c5cb0c-b378-4be3-a5fc-fb886985b998" valueTypeId="51055c38-840b-4e70-a146-a6ba2aec524d"/>
+    <refType typeId="23fa8146-ed0b-49e8-bddb-520fafddb169" valueTypeId="4ee03176-95be-479f-8ccc-c4442b1a8d7e"/>
+    <selectionType typeId="134421c0-027d-4160-acbd-c76c2e0b6f36" valueTypeId="a61e625f-aeeb-4b5e-98b7-d208157b37a1"/>
+    <listType typeId="ec28ac44-e5f0-4b78-8d4f-27be4e286638" valueTypeId="722cd98f-9a6a-4661-84dc-4cf73a32e0ef"/>
+    <managerType typeId="f215edf3-cd8e-4ea4-bdac-8743d5c1945e" valueTypeId="eca5ed30-c642-41bd-b76f-e5184d49ef77"/>
+  </producedTypes>
+  <name>ПродажаТоваров</name>
+  <synonym>
+    <key>ru</key>
+    <value>Продажа товаров</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Document.ПродажаТоваров.StandardAttribute.Number</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <numberType>String</numberType>
+  <numberLength>9</numberLength>
+  <numberAllowedLength>Variable</numberAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <postInPrivilegedMode>true</postInPrivilegedMode>
+  <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
+  <tabularSections uuid="f8d1b343-21e7-442b-8a23-1c765dec1836">
+    <producedTypes>
+      <objectType typeId="f2ed4785-6da0-405b-a1dc-8c642d1371e2" valueTypeId="2cdd69de-6627-489b-b6df-ec60a9f008d6"/>
+      <rowType typeId="b6698a71-110f-49d5-9b75-7397fe0a5fcd" valueTypeId="2d39eda1-cbd5-4771-b7e6-5b402e239bea"/>
+    </producedTypes>
+    <name>Товары</name>
+    <synonym>
+      <key>ru</key>
+      <value>Товары</value>
+    </synonym>
+    <attributes uuid="94e24504-ea6e-4fa8-9b4c-df2fe348d911">
+      <name>Номенклатура</name>
+      <synonym>
+        <key>ru</key>
+        <value>Номенклатура</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.Товары</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="255e3241-81f1-4841-aeb3-710dd4bd4941">
+      <name>Количество</name>
+      <synonym>
+        <key>ru</key>
+        <value>Количество</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>10</precision>
+          <scale>2</scale>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="a8829bf6-b532-486a-aeae-017e0843df50">
+      <name>Цена</name>
+      <synonym>
+        <key>ru</key>
+        <value>Цена</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>12</precision>
+          <scale>2</scale>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="2e87ee25-0ac8-4543-87e5-58997c91cd4b">
+      <name>Сумма</name>
+      <synonym>
+        <key>ru</key>
+        <value>Сумма</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>12</precision>
+          <scale>2</scale>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <lineNumberLength>9</lineNumberLength>
+  </tabularSections>
+</mdclass:Document>
